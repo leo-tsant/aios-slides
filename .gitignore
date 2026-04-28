@@ -1,0 +1,46 @@
+# Backups
+*.bak
+*.tmp
+
+# Dev scripts
+_*.py
+
+# Screenshots and dev artifacts
+preview-*.png
+v[0-9]*-*.png
+
+# Unreferenced agent run output
+AGENT-BRIEF.md
+extra-css-*.css
+slides-[0-9]*-[0-9]*.html
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Credentials
+credentials.json
+token.json
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
